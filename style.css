@@ -1,0 +1,710 @@
+*{
+    margin: 0;
+}
+
+:root{
+    --Neutral-Color: #f5f7fa;
+    --Primary-Color: #4caf4f;
+    --Text-Color: #18191f;
+    --White-Color: #fff;
+    --Text-Color2: #717171;
+    --Neutral-Color-Grey: #4D4D4D;
+    --Footer-Color: #263238;
+}
+
+#Login, #Sign-up{
+    display: none;
+}
+
+body{
+    font-family: Inter;
+}
+
+main{
+    flex-direction: column;
+    display: flex;
+    width: 100%;
+    height: auto;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+header{
+    width: 100%;
+    height: 84px;
+    background-color: var(--Neutral-Color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    box-sizing: border-box;
+}
+
+.Logo{
+    display: flex;
+    align-items: center;
+    width: auto;
+}
+
+.Fast-Acces{
+    display: flex;
+    width: 588px;
+    height: 24px;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.Fast-Acces a{
+    display: flex;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    color: var(--Text-Color);
+    font-size: 18px;
+    font-weight: 500;
+    align-items: center;
+}
+
+.Buttons{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 182px;
+    height: 40px;
+    justify-content: center;
+    color: var(--Primary-Color)
+}
+
+.Buttons label{
+    font-size: 18px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.Login{
+    width: 77px;
+    cursor: pointer;
+}
+
+.Sign-up{
+    width: 91px;
+    background-color: var(--Primary-Color);
+    border-radius: 6px;
+    color: var(--White-Color);
+    cursor: pointer;
+}
+
+.All-Us{
+    gap: 70px;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    display: flex;
+}
+
+.Hero{
+    display: flex;
+    width: 100%;
+    height: auto;
+    background-color: var(--Neutral-Color);
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 104px;
+    box-sizing: border-box;
+}
+
+.Introduction{
+    flex-wrap: wrap;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 104px;
+    padding: 96px 144px;
+    box-sizing: border-box;
+}
+
+.Title{
+    width: 657px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.Title h1{
+    width: 100%;
+    height: 152px;
+    font-weight: 600;
+    font-size: 64px;
+    line-height: 76px;
+}
+
+.Title p{
+    width: 100%;
+    height: 24px;
+    line-height: 24px;
+    font-size: 20px;
+    color: var(--Text-Color2);
+}
+
+.Title label{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 128px;
+    height: 52px;
+    background-color: var(--Primary-Color);
+    color: var(--White-Color);
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.Img, .Img img{
+    width: 391px;
+    height: 407px;
+}
+
+.Radio{
+    position: absolute;
+    top: 657px;
+}
+
+.Radio, .Radio img{
+    width: 46px;
+    height: 10px;
+}
+
+.Clients{
+    padding: 10px;
+    width: 100%;
+    height: auto;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 45px;
+}
+
+.Introduction-2{
+    flex-direction: column;
+    width: 50%;
+    height: auto;
+    display: flex;
+    text-align: center;
+    gap: 8px;
+    box-sizing: border-box;
+}
+
+.Introduction-2 h2{
+    font-size: 40px;
+    line-height: 44px;
+    font-weight: 600;
+    color: var(--Neutral-Color-Grey);
+}
+
+.Introduction-2 p{
+    font-size: 25px;
+    line-height: 24px;
+    font-weight: 400;
+    color: var(--Text-Color2);
+}
+
+.Presentation{
+    flex-wrap: wrap;
+    display: flex;
+    align-items: center;
+    height: 98px;
+    width: 70%;
+    gap: 100px;
+    justify-content: center;
+}
+
+.Presentation svg{
+    width: 70px;
+    height: 70px;
+}
+
+.Features{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+}
+
+.Features-Tittle{
+    flex-direction: column;
+    display: flex;
+    text-align: center;
+    width: 542px;
+    gap: 10px;
+}
+
+.Features-Tittle h2{
+    font-size: 40px;
+    line-height: 44px;
+    font-weight: 600;
+    color: var(--Neutral-Color-Grey);
+}
+
+.Features-Tittle p{
+    font-size: 25px;
+    line-height: 24px;
+    font-weight: 400;
+    color: var(--Text-Color2);
+}
+
+.Information{
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.Card{
+    width: 299px;
+    height: 260px;
+    height: auto;
+    box-shadow: 0px 2px 4px 0px #ABBED133;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.Card-Cont{
+    display: flex;
+    gap: 16px;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.Card h3{
+    font-size: 25px;
+    color: var(--Text-Color2);
+}
+
+.Card p{
+    font-size: 16px;
+    color: var(--Neutral-Color-Grey);
+}
+
+.Dates{
+    width: 100%;
+    height: auto;
+    display: flex;
+    gap: 45px;
+    flex-direction: column;
+}
+
+.Unseen{
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 100px;
+    padding: 20px 20px;
+    box-sizing: border-box;
+}
+
+.Information-2{
+    width: 601px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.Information-2 h2{
+    width: 100%;
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 44px;
+}
+
+.Information-2 p{
+    width: 100%;
+    height: auto;
+    line-height: 24px;
+    font-size: 20px;
+    color: var(--Text-Color2);
+}
+
+.Information-2 label{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 128px;
+    height: 52px;
+    background-color: var(--Primary-Color);
+    color: var(--White-Color);
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.Img-2, .Img-2 img{
+    width: 442px;
+    height: 433px;
+    object-fit: cover;
+}
+
+.Help{
+    width: 100%;
+    height: auto;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-direction: row;
+    padding: 20px 20px;
+    box-sizing: border-box;
+    background-color: var(--Neutral-Color);
+}
+
+.Help-Cont{
+    width:  540px;
+    height: 120px;
+}
+
+.Help-Cont h2{
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 44px;
+    width: 408px;
+}
+
+.Help-Cont p{
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+}
+
+.Information-3{
+    width: 540px;
+    height: 160px;
+    display: grid;
+    grid-template-rows: repeat(auto-fit, minmax(400x, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+}
+
+.People{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 30px;
+}
+
+.People svg{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 48px;
+    height: 48px;
+}
+
+.People div{
+    width: 191px;
+    height: 60px;
+}   
+
+.People div h3{
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 28px;
+    line-height: 36px;
+
+}
+
+.People div p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--Text-Color2);
+}
+
+.Design{
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 100px;
+    padding: 20px 20px;
+    box-sizing: border-box;
+}
+
+.Design-Cont{
+    width: 601px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.Design-Cont h2{
+    width: 100%;
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 44px;
+}
+
+.Design-Cont p{
+    width: 100%;
+    height: auto;
+    line-height: 24px;
+    font-size: 20px;
+    color: var(--Text-Color2);
+}
+
+.Design-Cont label{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 128px;
+    height: 52px;
+    background-color: var(--Primary-Color);
+    color: var(--White-Color);
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.Img-3, .Img-3 img{
+    width: 442px;
+    height: 433px;
+    object-fit: cover;
+}
+
+.Tesla{
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 100px;
+    padding: 20px 20px;
+    box-sizing: border-box;
+}
+
+.Tesla-Cont{
+    width: 748px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    gap: 8px;
+}
+
+.Img-4, .Img-4 img{
+    width: 326px;
+    height: 326px;
+    border-radius: 8px;
+}
+
+.Tesla-Cont p{
+    width: 100%;
+    height: auto;
+    line-height: 24px;
+    font-size: 20px;
+    color: var(--Text-Color2);
+}
+
+.Tesla h3{
+    width: 100%;
+    display: flex;
+    height: auto;
+    justify-content: flex-start;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 28px;
+    color: var(--Primary-Color);
+}
+
+.Customers{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    height: auto;
+    justify-content: center;
+    text-align: center;
+    gap: 20px;
+}
+
+.Customers p{
+    color: var(--Primary-Color); 
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    width: 50%;
+}
+
+.Customers svg{
+    width: 48px;
+    height: 48px;
+}
+
+.Marketing{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    padding: 20px 20px;
+    box-sizing: border-box;
+}
+
+.Mark-Tittle{
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    width: 1110px;
+    height: 124px;
+    gap: 8px;
+}
+
+.Mark-Tittle h2{
+    font-weight: 600px;
+    font-size: 40px;
+    line-height: 44px;
+    color: var(--Neutral-Color-Grey);
+}
+
+.Mark-Tittle p{
+    line-height: 24px;
+    font-size: 20px;
+    color: var(--Text-Color2);
+}
+
+.Choose{
+    width: 100%;
+    height: 366px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.Choose img{
+    width: 100%;
+    height: 366px;
+    object-fit: cover;
+}
+
+footer{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.Demo{
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: var(--Neutral-Color);
+    text-align: center;
+    gap: 32px;
+    padding: 32px 0;
+}
+
+.Demo h2{
+    width: 887px;
+    height: 152px;
+    font-weight: 600;
+    font-size: 64px;
+    line-height: 76px;
+}
+
+.Demo label{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 178px;
+    height: 52px;
+    background-color: var(--Primary-Color);
+    color: var(--White-Color);
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.End{
+    display: flex;
+    width: 100%;
+    height: auto;
+    box-sizing: border-box;
+    background-color: var(--Footer-Color);
+    justify-content: space-around;
+}
+
+.Final-logo{
+    display: flex;
+    width: 350px;
+    height: 190px;
+    height: auto;
+    padding: 20px 20px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    color: var(--Neutral-Color);
+}
+
+.Data{
+    flex-direction: row;
+    width: 635px;
+    display: flex;
+    gap: 30px;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+}
+
+.Data1{
+    flex-direction: column;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 160px;
+    height: auto;
+}
+
+.Data1 h3{
+    font-size: 20px;
+    color: var(--White-Color);
+}
+
+.Data1 p{
+    font-size: 14px;
+    color: var(--Neutral-Color);
+}
